@@ -1,0 +1,1 @@
+Notes for front end development
